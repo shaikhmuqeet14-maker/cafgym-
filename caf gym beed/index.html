@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CAF Gym & Fitness Center | Beed</title>
+
+    <meta
+        name="description"
+        content="CAF Gym and Fitness Center, Champavati Nagar Road, Beed. Train harder, get stronger and become your best version."
+    >
+
+    <style>
+
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+        .red {
+            color: #ff3b30;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(8, 8, 8, 0.88);
+            backdrop-filter: blur(12px);
+
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .navbar {
+            min-height: 78px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+
+            background: #ff3b30;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 20px;
+            font-weight: 900;
+
+            transform: skew(-8deg);
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .logo-text span {
+            color: #ff3b30;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        nav a {
+            color: #ddd;
+            font-size: 14px;
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff3b30;
+        }
+
+        .nav-btn {
+            background: #ff3b30;
+            padding: 12px 20px;
+            border-radius: 5px;
+
+            color: #fff !important;
+        }
+
+        .menu-btn {
+            display: none;
+
+            background: none;
+            border: none;
+
+            color: white;
+            font-size: 28px;
+
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+
+            position: relative;
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    circle at 75% 50%,
+                    rgba(255,59,48,0.18),
+                    transparent 35%
+                ),
+                linear-gradient(
+                    120deg,
+                    #050505,
+                    #101010
+                );
+        }
+
+        .hero::before {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(0,0,0,0.95),
+                    rgba(0,0,0,0.45),
+                    rgba(0,0,0,0.8)
+                );
+
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+
+            max-width: 720px;
+
+            padding-top: 80px;
+        }
+
+        .hero-label {
+            display: inline-block;
+
+            padding: 8px 14px;
+
+            border-left: 3px solid #ff3b30;
+
+            background: rgba(255,255,255,0.05);
+
+            color: #ff3b30;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 7vw, 86px);
+
+            line-height: 0.95;
+
+            text-transform: uppercase;
+
+            font-weight: 950;
+
+            letter-spacing: -3px;
+        }
+
+        .hero h1 span {
+            color: #ff3b30;
+        }
+
+        .hero p {
+            max-width: 600px;
+
+            margin-top: 25px;
+
+            color: #bdbdbd;
+
+            font-size: 17px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+
+            margin-top: 35px;
+
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 52px;
+
+            padding: 0 25px;
+
+            border-radius: 4px;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            transition: 0.3s;
+
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: #ff3b30;
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: #e72d23;
+            box-shadow: 0 12px 30px rgba(255,59,48,0.25);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255,255,255,0.25);
+            color: #fff;
+        }
+
+        .btn-outline:hover {
+            border-color: #ff3b30;
+            color: #ff3b30;
+        }
+
+        .hero-stats {
+            margin-top: 55px;
+
+            display: flex;
+            gap: 45px;
+
+            flex-wrap: wrap;
+        }
+
+        .stat strong {
+            display: block;
+
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        .stat small {
+            color: #888;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+
+        /* =========================
+           SECTION COMMON
+        ========================= */
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-heading {
+            max-width: 650px;
+
+            margin-bottom: 55px;
+        }
+
+        .section-heading .small-title {
+            color: #ff3b30;
+
+            font-size: 13px;
+            font-weight: 800;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(35px, 5vw, 55px);
+
+            line-height: 1;
+
+            text-transform: uppercase;
+            font-weight: 900;
+        }
+
+        .section-heading p {
+            color: #999;
+            margin-top: 18px;
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about {
+            background: #0d0d0d;
+        }
+
+        .about-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+        }
+
+        .about-visual {
+            min-height: 450px;
+
+            position: relative;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #161616,
+                    #080808
+                );
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            overflow: hidden;
+        }
+
+        .about-visual::after {
+            content: "CAF";
+
+            position: absolute;
+
+            font-size: 170px;
+            font-weight: 950;
+
+            color: rgba(255,255,255,0.025);
+
+            transform: rotate(-10deg);
+        }
+
+        .dumbbell {
+            position: relative;
+            z-index: 2;
+
+            font-size: 100px;
+
+            filter: drop-shadow(
+                0 20px 30px rgba(255,59,48,0.2)
+            );
+        }
+
+        .about-text h3 {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .about-text p {
+            color: #999;
+            margin-bottom: 20px;
+        }
+
+        .feature-list {
+            display: grid;
+            gap: 15px;
+
+            margin-top: 25px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .feature-icon {
+            width: 35px;
+            height: 35px;
+
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: rgba(255,59,48,0.12);
+
+            color: #ff3b30;
+
+            border-radius: 50%;
+        }
+
+        .feature span {
+            color: #ddd;
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           FEATURES
+        ========================= */
+
+        .features {
+            background: #080808;
+        }
+
+        .cards {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+        .card {
+            padding: 35px;
+
+            min-height: 220px;
+
+            background: #111;
+
+            border: 1px solid rgba(255,255,255,0.07);
+
+            transition: 0.35s;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+            left: 0;
+
+            width: 0;
+            height: 3px;
+
+            background: #ff3b30;
+
+            transition: 0.35s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255,59,48,0.25);
+        }
+
+        .card:hover::before {
+            width: 100%;
+        }
+
+        .card-icon {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #888;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           HOURS
+        ========================= */
+
+        .hours {
+            background: #0d0d0d;
+        }
+
+        .hours-box {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 50px;
+        }
+
+        .hours-list {
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .day {
+            display: flex;
+            justify-content: space-between;
+
+            padding: 17px 5px;
+
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+
+            color: #aaa;
+        }
+
+        .day strong {
+            color: #fff;
+        }
+
+        .day.closed {
+            color: #ff3b30;
+        }
+
+        .hours-note {
+            color: #777;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .open-card {
+            padding: 45px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #171717,
+                    #0b0b0b
+                );
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .open-status {
+            color: #36d16d;
+
+            font-size: 14px;
+            font-weight: 800;
+
+            margin-bottom: 15px;
+        }
+
+        .open-card h3 {
+            font-size: 35px;
+            line-height: 1.1;
+
+            margin-bottom: 20px;
+        }
+
+        .open-card p {
+            color: #888;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            background: #080808;
+        }
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 25px;
+        }
+
+        .contact-card {
+            padding: 35px;
+
+            background: #111;
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .contact-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .contact-card p {
+            color: #999;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 15px;
+
+            margin-top: 22px;
+        }
+
+        .contact-item-icon {
+            width: 42px;
+            height: 42px;
+
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: rgba(255,59,48,0.12);
+
+            border-radius: 50%;
+
+            font-size: 18px;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .contact-item span {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .map-box {
+            min-height: 100%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            background:
+                repeating-linear-gradient(
+                    45deg,
+                    #101010,
+                    #101010 10px,
+                    #0d0d0d 10px,
+                    #0d0d0d 20px
+                );
+
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .map-content {
+            padding: 40px;
+        }
+
+        .map-content .map-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .map-content h3 {
+            font-size: 24px;
+        }
+
+        .map-content p {
+            color: #888;
+            margin: 10px auto 25px;
+            max-width: 350px;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            padding: 80px 0;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(255,59,48,0.2),
+                    transparent 55%
+                ),
+                #0d0d0d;
+        }
+
+        .cta-box {
+            text-align: center;
+
+            max-width: 800px;
+
+            margin: auto;
+        }
+
+        .cta-box h2 {
+            font-size: clamp(35px, 6vw, 65px);
+
+            line-height: 1;
+
+            text-transform: uppercase;
+
+            font-weight: 900;
+        }
+
+        .cta-box p {
+            color: #999;
+            margin: 20px auto 30px;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 35px 0;
+
+            background: #050505;
+
+            border-top: 1px solid rgba(255,255,255,0.07);
+        }
+
+        .footer-inner {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 20px;
+        }
+
+        .copyright {
+            color: #666;
+            font-size: 13px;
+        }
+
+        .footer-brand {
+            font-weight: 900;
+        }
+
+        .footer-brand span {
+            color: #ff3b30;
+        }
+
+
+        /* =========================
+           ANIMATION
+        ========================= */
+
+        @keyframes fadeUp {
+
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .hero-content {
+            animation: fadeUp 1s ease forwards;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 850px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+            nav {
+                position: absolute;
+
+                top: 78px;
+                left: 0;
+
+                width: 100%;
+
+                padding: 20px;
+
+                background: #0b0b0b;
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 5px;
+
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            nav a {
+                padding: 13px;
+            }
+
+            .nav-btn {
+                text-align: center;
+            }
+
+            .about-grid,
+            .hours-box,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-visual {
+                min-height: 320px;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 75px 0;
+            }
+
+            .navbar {
+                min-height: 70px;
+            }
+
+            nav {
+                top: 70px;
+            }
+
+            .hero {
+                min-height: 760px;
+            }
+
+            .hero-content {
+                padding-top: 100px;
+            }
+
+            .hero h1 {
+                font-size: 48px;
+                letter-spacing: -2px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .hero-stats {
+                gap: 25px;
+            }
+
+            .stat strong {
+                font-size: 24px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                min-height: auto;
+            }
+
+            .open-card {
+                padding: 30px;
+            }
+
+            .contact-card {
+                padding: 25px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#home" class="logo">
+
+                <div class="logo-icon">
+                    CAF
+                </div>
+
+                <div class="logo-text">
+                    CAF <span>GYM</span>
+                </div>
+
+            </a>
+
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Open Menu"
+            >
+                ☰
+            </button>
+
+
+            <nav id="nav">
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#features">Facilities</a>
+
+                <a href="#hours">Hours</a>
+
+                <a href="#contact">Contact</a>
+
+                <a
+                    href="tel:09028940259"
+                    class="nav-btn"
+                >
+                    Call Now
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
+    <main>
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <div class="hero-label">
+                        CAF GYM & FITNESS CENTER
+                    </div>
+
+
+                    <h1>
+                        BUILD YOUR
+                        <span>STRONGEST</span>
+                        SELF.
+                    </h1>
+
+
+                    <p>
+                        Train harder. Get stronger.
+                        Push your limits and become
+                        the best version of yourself at
+                        CAF Gym & Fitness Center, Beed.
+                    </p>
+
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="tel:09028940259"
+                            class="btn btn-primary"
+                        >
+                            📞 Call Now
+                        </a>
+
+                        <a
+                            href="#contact"
+                            class="btn btn-outline"
+                        >
+                            View Location
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-stats">
+
+                        <div class="stat">
+
+                            <strong>5.0★</strong>
+
+                            <small>
+                                Google Rating
+                            </small>
+
+                        </div>
+
+
+                        <div class="stat">
+
+                            <strong>5AM</strong>
+
+                            <small>
+                                Opening Time
+                            </small>
+
+                        </div>
+
+
+                        <div class="stat">
+
+                            <strong>11PM</strong>
+
+                            <small>
+                                Closing Time
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ABOUT
+        ========================= -->
+
+        <section
+            class="about"
+            id="about"
+        >
+
+            <div class="container">
+
+                <div class="about-grid">
+
+
+                    <div class="about-visual">
+
+                        <div class="dumbbell">
+                            🏋️
+                        </div>
+
+                    </div>
+
+
+                    <div class="about-text">
+
+                        <div class="section-heading">
+
+                            <div class="small-title">
+                                About CAF
+                            </div>
+
+                            <h2>
+                                TRAIN.
+                                <span class="red">
+                                    TRANSFORM.
+                                </span>
+                            </h2>
+
+                        </div>
+
+
+                        <h3>
+                            CAF Gym & Fitness Center
+                        </h3>
+
+
+                        <p>
+                            CAF Gym & Fitness Center is
+                            located at Champavati Nagar Road,
+                            Shahinshah Nagar, Bir, Beed,
+                            Maharashtra.
+                        </p>
+
+
+                        <p>
+                            Whether your goal is building
+                            strength, improving fitness or
+                            transforming your lifestyle,
+                            CAF is built to help you keep
+                            moving forward.
+                        </p>
+
+
+                        <div class="feature-list">
+
+                            <div class="feature">
+
+                                <div class="feature-icon">
+                                    ✓
+                                </div>
+
+                                <span>
+                                    Fitness-focused environment
+                                </span>
+
+                            </div>
+
+
+                            <div class="feature">
+
+                                <div class="feature-icon">
+                                    ✓
+                                </div>
+
+                                <span>
+                                    Long daily opening hours
+                                </span>
+
+                            </div>
+
+
+                            <div class="feature">
+
+                                <div class="feature-icon">
+                                    ✓
+                                </div>
+
+                                <span>
+                                    Convenient Beed location
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             FEATURES
+        ========================= -->
+
+        <section
+            class="features"
+            id="features"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div class="small-title">
+                        Why CAF
+                    </div>
+
+                    <h2>
+                        LEVEL UP
+                        <span class="red">
+                            YOUR FITNESS
+                        </span>
+                    </h2>
+
+                    <p>
+                        A focused environment designed
+                        around consistency, strength and
+                        progress.
+                    </p>
+
+                </div>
+
+
+                <div class="cards">
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            🏋️
+                        </div>
+
+                        <h3>
+                            Strength Training
+                        </h3>
+
+                        <p>
+                            Build strength and work toward
+                            your fitness goals with consistent
+                            training.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            🔥
+                        </div>
+
+                        <h3>
+                            Fitness Focus
+                        </h3>
+
+                        <p>
+                            Stay active, improve your fitness
+                            and create a stronger daily routine.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            ⚡
+                        </div>
+
+                        <h3>
+                            Flexible Hours
+                        </h3>
+
+                        <p>
+                            Open from early morning until
+                            late evening on regular operating days.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            💪
+                        </div>
+
+                        <h3>
+                            Progress Mindset
+                        </h3>
+
+                        <p>
+                            Train with purpose and stay focused
+                            on becoming better every day.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            📍
+                        </div>
+
+                        <h3>
+                            Convenient Location
+                        </h3>
+
+                        <p>
+                            Easily accessible location at
+                            Champavati Nagar Road, Beed.
+                        </p>
+
+                    </div>
+
+
+                    <div class="card">
+
+                        <div class="card-icon">
+                            ⭐
+                        </div>
+
+                        <h3>
+                            5.0 Rated
+                        </h3>
+
+                        <p>
+                            CAF Gym currently has a
+                            5.0 Google rating based on
+                            4 reviews.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             HOURS
+        ========================= -->
+
+        <section
+            class="hours"
+            id="hours"
+        >
+
+            <div class="container">
+
+                <div class="hours-box">
+
+
+                    <div>
+
+                        <div class="section-heading">
+
+                            <div class="small-title">
+                                Opening Hours
+                            </div>
+
+                            <h2>
+                                TRAIN ON
+                                <span class="red">
+                                    YOUR TIME
+                                </span>
+                            </h2>
+
+                        </div>
+
+
+                        <div class="hours-list">
+
+                            <div class="day">
+                                <strong>Monday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day">
+                                <strong>Tuesday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day">
+                                <strong>Wednesday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day">
+                                <strong>Thursday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day">
+                                <strong>Friday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day">
+                                <strong>Saturday</strong>
+                                <span>5 AM – 11 PM</span>
+                            </div>
+
+                            <div class="day closed">
+                                <strong>Sunday</strong>
+                                <span>Closed</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="hours-note">
+                            Hours may differ on special holidays.
+                        </div>
+
+                    </div>
+
+
+                    <div class="open-card">
+
+                        <div class="open-status">
+                            ● REGULAR HOURS
+                        </div>
+
+                        <h3>
+                            EARLY START.
+                            <br>
+                            LATE FINISH.
+                        </h3>
+
+                        <p>
+                            Make time for your fitness.
+                            CAF Gym is open from 5 AM
+                            to 11 PM on regular operating days.
+                        </p>
+
+                        <br>
+
+                        <a
+                            href="tel:09028940259"
+                            class="btn btn-primary"
+                        >
+                            Call Gym
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             CONTACT
+        ========================= -->
+
+        <section
+            class="contact"
+            id="contact"
+        >
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div class="small-title">
+                        Find CAF
+                    </div>
+
+                    <h2>
+                        COME
+                        <span class="red">
+                            TRAIN
+                        </span>
+                        WITH US
+                    </h2>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <div class="contact-card">
+
+                        <h3>
+                            CAF Gym & Fitness Center
+                        </h3>
+
+                        <p>
+                            Gym & Fitness Center
+                        </p>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-item-icon">
+                                📍
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Address
+                                </strong>
+
+                                <span>
+                                    Champavati Nagar Rd,
+                                    Shahinshah Nagar,
+                                    Bir, Beed,
+                                    Maharashtra 431122
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-item-icon">
+                                📞
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Phone
+                                </strong>
+
+                                <span>
+                                    090289 40259
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-item-icon">
+                                ⭐
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Google Rating
+                                </strong>
+
+                                <span>
+                                    5.0 / 5.0 · 4 Reviews
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <br>
+
+
+                        <a
+                            href="tel:09028940259"
+                            class="btn btn-primary"
+                        >
+                            📞 Call CAF Gym
+                        </a>
+
+                    </div>
+
+
+                    <div class="map-box">
+
+                        <div class="map-content">
+
+                            <div class="map-icon">
+                                📍
+                            </div>
+
+                            <h3>
+                                CAF Gym & Fitness Center
+                            </h3>
+
+                            <p>
+                                Champavati Nagar Road,
+                                Shahinshah Nagar,
+                                Bir, Beed,
+                                Maharashtra 431122
+                            </p>
+
+                            <a
+                                href="#"
+                                class="btn btn-outline"
+                                onclick="openMap(event)"
+                            >
+                                Open in Google Maps
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             CTA
+        ========================= -->
+
+        <section class="cta">
+
+            <div class="container">
+
+                <div class="cta-box">
+
+                    <h2>
+                        YOUR BODY.
+                        <br>
+                        YOUR <span class="red">LIMITS.</span>
+                    </h2>
+
+                    <p>
+                        Stop waiting for the perfect day.
+                        Start training today.
+                    </p>
+
+                    <a
+                        href="tel:09028940259"
+                        class="btn btn-primary"
+                    >
+                        📞 Contact CAF Gym
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <div class="footer-brand">
+                CAF <span>GYM</span>
+            </div>
+
+            <div class="copyright">
+                © 2026 CAF Gym & Fitness Center.
+                All Rights Reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const nav = document.getElementById("nav");
+
+        menuBtn.addEventListener("click", function () {
+
+            nav.classList.toggle("active");
+
+        });
+
+
+        document.querySelectorAll("nav a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                nav.classList.remove("active");
+
+            });
+
+        });
+
+
+        function openMap(event) {
+
+            event.preventDefault();
+
+            /*
+             * Google Maps location link can be added here
+             * after finalizing the website.
+             */
+
+            alert(
+                "Google Maps location link will be connected here."
+            );
+
+        }
+
+    </script>
+
+
+</body>
+</html>
